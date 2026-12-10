@@ -1,0 +1,31 @@
+.footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: small;
+    font-weight: 300;
+}
+.footer-icon{
+    color: red;
+}
+.footer a{
+    color:black;
+    text-decoration: none;
+}
+.footer-h1{
+    text-align: center;
+     color:rgb(92, 92, 227);
+}
+.my-heading{
+     text-align: center;
+}
+.primary-color{
+     color:rgb(92, 92, 227);
+}
+.secondary-color{
+     color:rgb(40, 211, 140);
+}
+ /* .my-heading{
+    text-align: center;
+    color:rgb(92, 92, 227);
+ } */
